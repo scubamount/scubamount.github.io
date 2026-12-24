@@ -1,3 +1,3 @@
 # scubamount.github.io
 
-Redirects the old `scubamount.github.io/sco-core` site to `scuba-sc.github.io/sco-core`, keeping the path. The SCO repositories moved to the [scuba-sc](https://github.com/scuba-sc) organization on 2026-10-21.
+Sends `scubamount.github.io` to [Scuba Labs](https://scubalabs.pages.dev/), and old `/sco-core` addresses to `scuba-sc.github.io/sco-core` with their path.
